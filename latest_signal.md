@@ -1,3 +1,3 @@
-# 0-2 DTE Index ETF Signal — 2026-12-24 19:39
+# 0-2 DTE Index ETF Signal — 2026-12-25 19:26
 
 _No tradeable chains right now. This usually means the run happened outside market hours or on a chain at/after expiry (IV collapsed, deltas pinned). Re-run during the session._
