@@ -1,15 +1,15 @@
-# 0-2 DTE Index ETF Signal — 2026-12-29 20:56
+# 0-2 DTE Index ETF Signal — 2026-12-30 23:44
 
 _Pre-market/open setup tool. yfinance data is delayed — confirm on the live tape before entering. Not trade advice._
 
 | Rank | Contract | Side | Score | Spot | Δ | IV | Mid | Spread | OI | Vol | Liquid |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | QQQ 2026-12-30 674P | PUT | 0.604 | 674.32 | -0.46 | 11.0% | 2.01 | 0.5% | 684 | 30473 | yes |
-| 2 | SPY 2026-12-30 737C | CALL | 0.505 | 736.10 | +0.43 | 9.1% | 1.56 | 0.6% | 7177 | 83141 | yes |
-| 3 | IWM 2026-12-30 267C | CALL | 0.421 | 266.64 | +0.42 | 9.2% | 0.56 | 1.8% | 995 | 9463 | yes |
+| 1 | IWM 2026-12-31 262P | PUT | 0.616 | 262.43 | -0.40 | 12.0% | 0.71 | 1.4% | 19790 | 20549 | yes |
+| 2 | SPY 2026-12-31 729P | PUT | 0.533 | 729.58 | -0.44 | 10.3% | 1.92 | 0.5% | 5425 | 59201 | yes |
+| 3 | QQQ 2026-12-31 669P | PUT | 0.531 | 669.55 | -0.46 | 14.9% | 2.62 | 1.9% | 2914 | 34277 | yes |
 
 ## Factor breakdown
 
-1. **QQQ 2026-12-30 674P** — directional_bias: 0.02, relative_strength: 1.00, premium_value: 0.83, liquidity: 0.90, strike_quality: 0.92
-2. **SPY 2026-12-30 737C** — directional_bias: 0.11, relative_strength: 0.53, premium_value: 0.52, liquidity: 0.97, strike_quality: 0.85
-3. **IWM 2026-12-30 267C** — directional_bias: 0.03, relative_strength: 0.33, premium_value: 0.51, liquidity: 0.93, strike_quality: 0.81
+1. **IWM 2026-12-31 262P** — directional_bias: 0.33, relative_strength: 1.00, premium_value: 0.30, liquidity: 0.94, strike_quality: 0.69
+2. **SPY 2026-12-31 729P** — directional_bias: 0.21, relative_strength: 0.58, premium_value: 0.36, liquidity: 0.98, strike_quality: 0.93
+3. **QQQ 2026-12-31 669P** — directional_bias: 0.25, relative_strength: 0.49, premium_value: 0.45, liquidity: 0.92, strike_quality: 0.96
